@@ -21,5 +21,3 @@ Its just a Nintendo Video reskin, same player and everything
 
  I dont have a guide yet, since this is in very early stages, but i assure you i will make a guide ;)
  explaining everything in detail (im totally not lazy)
-
- *Kirusa was here*
